@@ -216,10 +216,7 @@ const api = {
     takePending: (): Promise<number> => ipcRenderer.invoke(CH.quickNotePending),
     /** Whether the accelerator could be bound after a settings change. */
     onStatus: (cb: (s: { accelerator: string; registered: boolean }) => void) =>
-      on<{ accelerator: string; registered: boolean }>(CH.quickNoteStatus, cb),
-    /** Create a "Lumina Quick Note" shortcut (targets the launcher exe) on the desktop. */
-    createDesktopShortcut: (): Promise<{ ok: boolean; path?: string; error?: string }> =>
-      ipcRenderer.invoke(CH.quickNoteCreateShortcut)
+      on<{ accelerator: string; registered: boolean }>(CH.quickNoteStatus, cb)
   },
 
   files: {

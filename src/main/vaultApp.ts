@@ -32,6 +32,8 @@ import { destroyTray, ensureTray } from './tray'
 import { getRoot } from './vault'
 import { createWindow, updateTitleBarOverlay, type Bounds } from './window'
 
+if (process.platform === 'win32') app.setAppUserModelId('com.nihil.lumina')
+
 // Must run before the app is ready, so the scheme counts as privileged.
 registerScheme()
 

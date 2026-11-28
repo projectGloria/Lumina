@@ -83,7 +83,6 @@ jobs:
           $ErrorActionPreference = 'Stop'
           $src = 'release/win-unpacked'
           if (-not (Test-Path (Join-Path $src 'Lumina.exe'))) { throw "Lumina.exe not found in $src" }
-          if (-not (Test-Path (Join-Path $src 'Lumina Quick Note.exe'))) { throw "Lumina Quick Note.exe not found in $src" }
           New-Item -ItemType Directory -Force -Path stage | Out-Null
           Copy-Item -Path (Join-Path $src '*') -Destination stage -Recurse -Force
           Get-ChildItem stage | Select-Object -First 50

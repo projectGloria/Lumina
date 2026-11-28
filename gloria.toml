@@ -6,6 +6,6 @@ icon           = "resources/icon.ico"
 accent         = "#d97706"
 description    = "Claude-styled knowledge workspace & notes"
 needs_webview2 = false
-data_folders   = ["%APPDATA%\\lumina", "%APPDATA%\\lumina-quicknote"]
+data_folders   = ["%APPDATA%\\lumina"]
 legacy_names   = ["Lumina"]
 app_user_model_id = "com.nihil.lumina"

@@ -135,10 +135,8 @@ export function sanitizeFileName(name: string): string {
  * directory sits between the binary and the real arguments. Switches are
  * dropped so Chromium's own flags never look like a file.
  *
- * The `accept` predicate is a parameter because there are now two callers that
- * disagree about what counts: Vault wants notes, and the launch router in
- * `fileRoute.ts` wants any text document at all. The argv arithmetic is the
- * part that is easy to get wrong, and it should exist once.
+ * The `accept` predicate is a parameter so callers can filter for specific
+ * document types without duplicating the argv slicing arithmetic.
  */
 export function argPathsFrom(
   argv: string[],
